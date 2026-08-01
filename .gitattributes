@@ -1,0 +1,6 @@
+﻿public/assets/** linguist-vendored
+transcripts/** linguist-vendored
+*.png linguist-vendored
+*.jpg linguist-vendored
+*.zip linguist-vendored
+*.jar linguist-vendored

@@ -1,0 +1,10 @@
+﻿.env
+config.yml
+core.yml
+*.log
+*.bak
+*.zip
+*.jar
+*.class
+node_modules/
+transcripts/
